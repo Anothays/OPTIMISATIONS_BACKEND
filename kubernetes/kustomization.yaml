@@ -1,0 +1,19 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: sakila
+
+resources:
+  - 00-namespace.yaml
+  - 10-db.yaml
+  - 20-api.yaml
+  - 30-prometheus.yaml
+  - 40-alertmanager.yaml
+  - 50-grafana.yaml
+
+# Dashboards Grafana (aussi montés par docker-compose)
+configMapGenerator:
+  - name: grafana-dashboards
+    files:
+      - dashboards/jvm-micrometer_rev10.json
+      - dashboards/spring-boot-kpi.json
