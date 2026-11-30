@@ -4,12 +4,12 @@ kind: Kustomization
 namespace: sakila
 
 resources:
-  - 00-namespace.yaml
-  - 10-db.yaml
-  - 20-api.yaml
-  - 30-prometheus.yaml
-  - 40-alertmanager.yaml
-  - 50-grafana.yaml
+  - manifestes/00-namespace.yaml
+  - manifestes/10-db.yaml
+  - manifestes/20-api.yaml
+  - manifestes/30-prometheus.yaml
+  - manifestes/40-alertmanager.yaml
+  - manifestes/50-grafana.yaml
 
 # Dashboards Grafana (aussi montés par docker-compose)
 configMapGenerator:
