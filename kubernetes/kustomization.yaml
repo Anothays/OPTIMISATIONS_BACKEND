@@ -11,7 +11,6 @@ resources:
   - manifestes/40-alertmanager.yaml
   - manifestes/50-grafana.yaml
 
-# Dashboards Grafana (aussi montés par docker-compose)
 configMapGenerator:
   - name: grafana-dashboards
     files:

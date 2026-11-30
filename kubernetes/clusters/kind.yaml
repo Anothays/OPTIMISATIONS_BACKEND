@@ -1,15 +1,8 @@
-# Configuration du cluster kind local (lue par `kind`, pas par `kubectl`).
-# Ne pas ajouter aux resources de kubernetes/kustomization.yaml.
-#
-#   kind create cluster --config kubernetes/clusters/kind.yaml
-#   kubectl apply -k kubernetes --server-side
-#   kind delete cluster --name sakila
 kind: Cluster
 apiVersion: kind.x-k8s.io/v1alpha4
 name: sakila
 nodes:
   - role: control-plane
-    # Expose les NodePorts des Services sur localhost
     extraPortMappings:
       - containerPort: 30080 # API Sakila
         hostPort: 30080
