@@ -1,5 +1,7 @@
 # Déploiement Kubernetes de l'application Sakila
 
+## équipe : Tristan Renard & Jérémy Sananikone 
+
 ## Objectif du TP : déployer l'application SakilaSpringBootMVC dans un cluster Kubernetes
 
 ### Objectifs pédagogiques
